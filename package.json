@@ -10,9 +10,9 @@
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.0",
-    "astro": "^7.4.0",
+    "astro": "^7.5.3",
     "exifreader": "^4.29.0",
-    "openai": "^4.95.1"
+    "openai": "^7.80.0"
   },
   "allowScripts": {
     "exifreader@4.45.0": true,
